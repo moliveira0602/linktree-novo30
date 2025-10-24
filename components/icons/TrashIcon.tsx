@@ -1,0 +1,6 @@
+import React from 'react';
+import { Trash2 } from 'lucide-react';
+
+export const TrashIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <Trash2 {...props} strokeWidth="2.8" />
+);
